@@ -1,0 +1,181 @@
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: 'Playfair Display', serif;
+    background-color: #f8f0dc;
+  }
+  
+  .container {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+  }
+  
+  .sidebar {
+    width: 240px;
+    background-color: #2c5a9e;
+    color: #fff;
+    padding: 1.5rem 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+  
+  .logo {
+    width: 220px;
+    height: 83px;
+    margin-top: 79px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+  
+  
+  .sweetheart {
+    font-family: 'Qwigley', cursive;
+    font-size: 64px;
+    color: #d6a76d;
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+  
+  .goldshop {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: #ffffff;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-left: auto;
+  }
+  
+  .nav {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    font-family: 'Playfair Display', serif;
+  }
+  
+  .nav-link {
+    color: #d8e4f0;
+    text-decoration: none;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    padding: 0.6rem 1rem;
+    border-radius: 6px;
+    transition: background 0.3s ease;
+  }
+  
+  .nav-icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    object-fit: contain;
+  }
+  
+  
+  .nav-link span {
+    margin-right: 10px;
+    font-size: 1.2rem;
+  }
+  
+  .nav-link:hover {
+    background-color: #3b6cb5;
+  }
+  
+  .nav-link.active {
+    background-color: #d6a76d;
+    color: #000;
+    font-weight: bold;
+  }
+  
+  .main-content {
+    flex: 1;
+    background-color: #f8f0dc;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .top-bar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+  }
+  
+  .profile-dropdown {
+    position: relative;
+    display: inline-block;
+  }
+  
+  .profile {
+    background-color: #2c5a9e;
+    color: white;
+    padding: 0.5rem 1rem;
+    display: flex;
+    align-items: center;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 0.5rem;
+    background-color: #ddd;
+  }
+  
+  .profile-info span {
+    font-weight: bold;
+    font-size: 0.95rem;
+  }
+  
+  .profile-info small {
+    display: block;
+    font-size: 0.7rem;
+    color: #ddd;
+  }
+  
+  .dropdown-icon {
+    margin-left: 10px;
+    font-size: 0.8rem;
+  }
+  
+  .dropdown-menu {
+    font-family: 'Playfair Display', serif;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: #d8eaff;
+    min-width: 160px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+    border-radius: 4px;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(-10px);
+    pointer-events: none;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+  }
+  
+  .dropdown-menu.show {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+  
+  .dropdown-menu a {
+    display: block;
+    padding: 10px 15px;
+    color: #333;
+    text-decoration: none;
+    font-size: 0.9rem;
+  }
+  
+  .dropdown-menu a:hover {
+    background-color: #f0f0f0;
+  }
+  

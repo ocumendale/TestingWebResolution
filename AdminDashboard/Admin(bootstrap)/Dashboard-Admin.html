@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Qwigley&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <style>
+      body {
+        display: flex;
+        font-family: 'Playfair Display', serif;
+        background-color: #F5EEDC;
+      }
+      .sidebar {
+        min-width: 250px;
+        max-width: 250px;
+        height: 100vh;
+        background-color: #676059;
+      }
+      .sidebar .nav-link.active {
+        background-color: #F7CB85 !important;
+        color: #000 !important;
+        }
+
+      .content {
+        flex-grow: 1;
+        padding: 20px;
+      }
+    .sweetheart {
+        font-family: 'Qwigley', cursive;
+        font-size: 64px;
+        color: #d6a76d;
+        font-weight: 400;
+        line-height: 100%;
+        letter-spacing: 0%;
+        }
+    
+    .goldshop {
+        font-family: 'Playfair Display', serif;
+        font-size: 28px;
+        color: #ffffff;
+        line-height: 100%;
+        letter-spacing: 0%;
+        margin-left: auto;
+    }
+    .logo {
+        width: 220px;
+        height: 83px;
+        margin-top: 20px;
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+    }
+    .nav-icon {
+        width: 20px;
+        height: 20px;
+        margin-right: 10px;
+        object-fit: contain;
+    }
+    .card {
+        background-color: #fff;
+        font-family: 'Lora', serif;
+    }
+    .card h3 {
+    color: #333;
+    }
+    .border-gold {
+        border-color: #F7CB85 !important;
+    }
+
+
+    </style>
+  </head>
+  <body>
+    <!-- Sidebar -->
+    <div class="d-flex flex-column flex-shrink-0 p-3 sidebar">
+    
+    <br><br><br>
+    <div class="logo">
+        <div class="sweetheart">SweetHeart</div>
+        <div class="goldshop">Gold Shop</div>
+    </div>
+
+    <br><br><br>
+    </a>
+    <ul class="nav nav-pills flex-column mb-auto">
+        <li class="nav-item mb-4">
+          <a href="#" class="nav-link active">
+            <img src="../icons/home.png" alt="Dashboard" class="nav-icon" />
+            Dashboard</a>
+        </li>
+        <li class="mb-4">
+            <a href="#" class="nav-link text-white">
+                <img src="../icons/inventory.png" alt="Inventory" class="nav-icon" />
+                Inventory</a>
+        </li>
+        <li class="mb-4">
+            <a href="#" class="nav-link text-white">
+                <img src="../icons/orders.png" alt="Orders" class="nav-icon" />
+                Orders</a>
+        </li>
+        <li class="mb-4">
+            <a href="#" class="nav-link text-white">
+                <img src="../icons/customers.png" alt="Customers" class="nav-icon" />
+                Customers</a>
+        </li>
+        <li class="mb-4">
+            <a href="#" class="nav-link text-white">
+                <img src="../icons/salesreport.png" alt="salesreport" class="nav-icon" />
+                Sales Report</a>
+        </li>
+        <li class="mb-4">
+            <a href="#" class="nav-link text-white">
+                <img src="../icons/accounts.png" alt="accounts" class="nav-icon" />
+                Accounts</a>
+        </li>
+      </ul>
+      
+    </div>
+
+    <!-- Content Area -->
+    <div class="content">
+        <div class="d-flex justify-content-between align-items-center mt-3 mx-3">
+            <!-- Left: Title -->
+            <p style="font-size: 64px; font-weight: 700; line-height: 100%; margin: 0;">
+              DASHBOARD
+            </p>
+          
+
+            <div class="dropdown">
+              <button class="btn btn-secondary dropdown-toggle d-flex align-items-center px-4 py-2 rounded-pill" 
+                      type="button" data-bs-toggle="dropdown" aria-expanded="false" 
+                      style="font-size: 18px; font-weight: 500; background-color: #F7CB85; color: #000;">
+
+                <img src="../icons/AdminPhoto.jpg" alt="Profile" 
+                    class="rounded-circle" 
+                    style="width:48px; height:48px; object-fit:cover; margin-right:20px;">
+                 
+
+                    <div class="d-flex flex-column align-items-start">
+                        <span style="font-size: 18px; font-weight: 600; line-height: 1;">Nathaniel S.</span>
+                        <span style="font-size: 12px; font-weight: 400; line-height: 1;text-transform: uppercase;">admin</span>
+                    </div>
+              </button>
+              <ul class="dropdown-menu dropdown-menu-end dropdown-menu-dark">
+                <li><a class="dropdown-item" href="#">something</a></li>
+                <li><a class="dropdown-item" href="#">something</a></li>
+                <li><a class="dropdown-item" href="#">something</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="#">Logout</a></li>
+              </ul>
+            </div>
+          </div>
+          
+          
+
+
+    <br>
+    <div class="container-fluid mt-4">
+        <div class="row g-3">
+          <!-- Box 1 -->
+          <div class="col-md-3">
+            <div class="card border-0 custom-box border-top border-5 border-gold shadow-sm h-100">
+              <div class="card-body text-center">
+                <h6 class="card-title fw-bold">Today's Sales:</h6>
+                <br>
+                <h3 class="fw-bold" style="font-weight: 400; font-size: 35px; line-height: 100%;">₱32,323</h3>
+                <br>
+              </div>
+            </div>
+          </div>          
+      
+          <!-- Box 2 -->
+          <div class="col-md-3">
+            <div class="card border-0 border-top border-5 border-gold shadow-sm h-100">
+              <div class="card-body text-center">
+                <h6 class="card-title fw-bold">Monthly Orders:</h6>
+                <br>
+                <h3 class="fw-bold" style="font-weight: 400; font-size: 35px; line-height: 100%;">25</h3>
+                <br>
+              </div>
+            </div>
+          </div>
+      
+          <!-- Box 3 -->
+          <div class="col-md-3">
+            <div class="card border-0 border-top border-5 border-gold shadow-sm h-100">
+              <div class="card-body text-center">
+                <h6 class="card-title fw-bold">Low Stock Items:</h6>
+                <br>
+                <h3 class="fw-bold" style="font-weight: 400; font-size: 35px; line-height: 100%;">10</h3>
+                <br>
+              </div>
+            </div>
+          </div>
+      
+          <!-- Box 4 -->
+          <div class="col-md-3">
+            <div class="card border-0 border-top border-5 border-gold shadow-sm h-100">
+              <div class="card-body text-center">
+                <h6 class="card-title fw-bold">Monthly Revenue:</h6>
+                <br>
+                <h3 class="fw-bold" style="font-weight: 400; font-size: 35px; line-height: 100%;">₱232,323</h3>
+                <br>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+
+
+      <div class="row mt-4">
+        <!-- All Orders -->
+        <div class="col-md-8">
+          <div class="card border-0 shadow-sm h-100">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">All Orders</h5>
+              <hr class="my-3 border-top border-3 opacity-100 border-gold">
+              <table class="table border-gold">
+                <thead>
+                  <tr>
+                    <th scope="col">Order ID</th>
+                    <th scope="col">CUSTOMERS</th>
+                    <th scope="col">PRODUCT</th>
+                    <th scope="col">STATUS</th>
+                    <th scope="col">DATE</th>
+                    <th scope="col">Amount</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">#ORD-001</th>
+                    <td>Nathan De Guzman</td>
+                    <td>Necklace</td>
+                    <td>Complete</td>
+                    <td>2023-10-01</td>
+                    <td>₱3,400</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">#ORD-001</th>
+                    <td>Jovylynn Santos</td>
+                    <td>Necklace</td>
+                    <td>Complete</td>
+                    <td>2023-10-01</td>
+                    <td>₱8,500</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">#ORD-001</th>
+                    <td>Pathrick Miranda</td>
+                    <td>Bracelet</td>
+                    <td>Pending</td>
+                    <td>2023-10-01</td>
+                    <td>₱2,500</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">#ORD-004</th>
+                    <td>Dale Ocumen</td>
+                    <td>Necklace</td>
+                    <td>Canceled</td>
+                    <td>2023-10-01</td>
+                    <td>₱1,800</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      
+
+        <!-- Top Products -->
+        <div class="col-md-4">
+          <div class="card border-0 shadow-sm h-100">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Top Products</h5>
+              <hr class="my-3 border-top border-3 opacity-100 border-gold">
+              <div class="card-body p-2">
+
+                <!-- Product Item1 -->
+                <div class="d-flex justify-content-between align-items-center py-2 border-bottom border-bottom:1px solid;" style="border-color:#F7CB85 !important;">
+                  <div class="d-flex align-items-center">
+                    <img src="../productPic/necklace.jpg" class="rounded-circle me-2" width="30" height="30">
+                    <div class="d-flex align-items-center">
+                      <div class="fw-semibold me-5 text-truncate" style="font-size: 0.8rem; width: 100px;">
+                        Gold Necklace
+                      </div>
+                      <span class="badge d-flex align-items-center justify-content-center"
+                      style="background-color:#F7CB85; color:#000; font-size:0.65rem; width:70px; height:20px;">NECKLACE</span>
+                    </div>
+                  </div>
+                  <div class="fw-bold" style="font-size: 0.8rem;">₱4,999</div>
+                </div>
+
+                <!-- Product Item2 -->
+                <div class="d-flex justify-content-between align-items-center py-2 border-bottom border-bottom:1px solid;" style="border-color:#F7CB85 !important;">
+                  <div class="d-flex align-items-center">
+                    <img src="../productPic/ring.jpg" class="rounded-circle me-2" width="30" height="30">
+                    <div class="d-flex align-items-center">
+                      <div class="fw-semibold me-5 text-truncate" style="font-size: 0.8rem; width: 100px;">
+                        Gold Ring
+                      </div>
+                      <span class="badge d-flex align-items-center justify-content-center"
+                      style="background-color:#F7CB85; color:#000; font-size:0.65rem; width:70px; height:20px;">RING</span>
+                    </div>
+                  </div>
+                  <div class="fw-bold" style="font-size: 0.8rem;">₱6,999</div>
+                </div>
+
+                <!-- Product Item3 -->
+                <div class="d-flex justify-content-between align-items-center py-2 border-bottom border-bottom:1px solid;" style="border-color:#F7CB85 !important;">
+                  <div class="d-flex align-items-center">
+                    <img src="../productPic/earring.jpg" class="rounded-circle me-2" width="30" height="30">
+                    <div class="d-flex align-items-center">
+                      <div class="fw-semibold me-5 text-truncate" style="font-size: 0.8rem; width: 100px;">
+                        Gold Earring
+                      </div>
+                      <span class="badge d-flex align-items-center justify-content-center"
+                      style="background-color:#F7CB85; color:#000; font-size:0.65rem; width:70px; height:20px;">EARRING</span>
+                    </div>
+                  </div>
+                  <div class="fw-bold" style="font-size: 0.8rem;">₱2,999</div>
+                </div>
+
+                <!-- Product Item4 -->
+                <div class="d-flex justify-content-between align-items-center py-2 border-bottom border-bottom:1px solid;" style="border-color:#F7CB85 !important;">
+                  <div class="d-flex align-items-center">
+                    <img src="../productPic/bracelet.jpg" class="rounded-circle me-2" width="30" height="30">
+                    <div class="d-flex align-items-center">
+                      <div class="fw-semibold me-5 text-truncate" style="font-size: 0.8rem; width: 100px;">
+                        Gold Bracelet
+                      </div>
+                      <span class="badge d-flex align-items-center justify-content-center"
+                      style="background-color:#F7CB85; color:#000; font-size:0.65rem; width:70px; height:20px;">BRACELET</span>
+                    </div>
+                  </div>
+                  <div class="fw-bold" style="font-size: 0.8rem;">₱7,999</div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+      
+
+
+
+
+      <div class="row mt-4">
+        <!-- Messages -->
+        <div class="col-md-8">
+          <div class="card border-0 shadow-sm h-100" style="border-radius: 10px;">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Messages</h5>
+              <hr class="my-3 border-top border-3 opacity-100 border-gold">
+        
+              <!-- Message List -->
+              <ul class="list-group list-group-flush">
+                <!-- Message Item -->
+                <li class="list-group-item d-flex align-items-center border-0 px-0">
+                  <img src="sn.jpg" alt="Santos Nathaniel" class="rounded-circle me-3" style="width:40px; height:40px; object-fit:cover;">
+                  <div class="flex-grow-1">
+                    <strong>Santos, Nathaniel S.</strong>
+                    <p class="mb-0 text-muted small">Boss, available ka?</p> <!-- nakaparagraph lang siya, kayo na bahala pag backend -->
+                  </div>
+                  <small class="text-muted">2 mins ago</small>
+                </li>
+        
+                <li class="list-group-item d-flex align-items-center border-0 px-0">
+                  <img src="dp.jpg" alt="De Guzman Patrick" class="rounded-circle me-3" style="width:40px; height:40px; object-fit:cover;">
+                  <div class="flex-grow-1">
+                    <strong>De Guzman, Patrick E.</strong>
+                    <p class="mb-0 text-muted small">Ya, goods ha to?</p> <!-- nakaparagraph lang siya, kayo na bahala pag backend -->
+                  </div>
+                  <small class="text-muted">3 hours ago</small>
+                </li>
+        
+                <li class="list-group-item d-flex align-items-center border-0 px-0">
+                  <img src="mj.jpg" alt="Miranda Jovy Anne" class="rounded-circle me-3" style="width:40px; height:40px; object-fit:cover;">
+                  <div class="flex-grow-1">
+                    <strong>Miranda, Jovy Anne</strong>
+                    <p class="mb-0 text-muted small">Good shit to ya?</p> <!-- nakaparagraph lang siya, kayo na bahala pag backend -->
+                  </div>
+                  <small class="text-muted">5 hours ago</small>
+                </li>
+        
+                <li class="list-group-item d-flex align-items-center border-0 px-0">
+                  <img src="od.jpg" alt="Ocumen Dale" class="rounded-circle me-3" style="width:40px; height:40px; object-fit:cover;">
+                  <div class="flex-grow-1">
+                    <strong>Ocumen, Dale D.</strong>
+                    <p class="mb-0 text-muted small">Solid yung kwintas ya, mamats</p> <!-- nakaparagraph lang siya, kayo na bahala pag backend -->
+                  </div>
+                  <small class="text-muted">5 hours ago</small>
+                </li>
+              </ul>
+              <!-- End Message List -->
+        
+            </div>
+          </div>
+        </div>
+        
+      
+    <!-- Recent Activities -->
+    <div class="col-md-4">
+      <div class="card border-0 border-5 shadow-sm h-100" style="border-color: #F7CB85; border-radius: 10px;">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">Recent Activities</h5>
+          <hr class="my-3 border-top border-3 opacity-100 border-gold">
+
+          <!-- Activity List -->
+          <div class="activity-item d-flex align-items-center mb-3">
+            <img src="../icons/newOrder.png" alt="icon" width="32" height="32" class="me-3">
+            <div>
+              <p class="mb-0 fw-semibold">New order received</p>
+              <small class="text-muted">2 mins ago</small>
+            </div>
+          </div>
+
+          <div class="activity-item d-flex align-items-center mb-3">
+            <img src="../icons/jewelry.png" alt="icon" width="32" height="32" class="me-3">
+            <div>
+              <p class="mb-0 fw-semibold">Stock updated</p>
+              <small class="text-muted">15 mins ago</small>
+            </div>
+          </div>
+
+          <div class="activity-item d-flex align-items-center mb-3">
+            <img src="../icons/newcustomer.png" alt="icon" width="32" height="32" class="me-3">
+            <div>
+              <p class="mb-0 fw-semibold">New customer message</p>
+              <small class="text-muted">30 mins ago</small>
+            </div>
+          </div>
+
+          <div class="activity-item d-flex align-items-center">
+            <img src="../icons/lowstock.png" alt="icon" width="32" height="32" class="me-3">
+            <div>
+              <p class="mb-0 fw-semibold">Payment confirmed</p>
+              <small class="text-muted">1 hour ago</small>
+            </div>
+          </div>
+          <!-- End Activity List -->
+
+        </div>
+      </div>
+    </div>
+      </div>
+      <!-- End Recent Activities -->
+
+      
+
+
+    </div>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        document.querySelectorAll("table tbody tr td:nth-child(4)").forEach(function (cell) {
+          let status = cell.textContent.trim().toLowerCase();
+          let badge = document.createElement("span");
+          badge.classList.add("badge", "rounded-pill", "px-3", "py-2", "text-white");
+    
+          if (status === "complete") {
+            badge.style.backgroundColor = "#86D391";
+            badge.textContent = "COMPLETE";
+          } else if (status === "canceled") {
+            badge.style.backgroundColor = "#FF7477";
+            badge.textContent = "CANCELED";
+          } else if (status === "pending") {
+            badge.style.backgroundColor = "#F7BA69";
+            badge.textContent = "PENDING";
+          }
+    
+          cell.textContent = "";
+          cell.appendChild(badge);
+        });
+      });
+    </script>
+    
+      
+      
+      
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js" crossorigin="anonymous"></script>
+  </body>
+</html>

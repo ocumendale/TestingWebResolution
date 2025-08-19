@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Orders</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Qwigley&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Orders.css" />
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <div class="logo">
+        <div class="sweetheart">SweetHeart</div>
+        <div class="goldshop">Gold Shop</div>
+      </div>
+
+      <br><br><br>
+      <nav class="nav">
+        <a href="AdminDashboard.html" class="nav-link">
+          <img src="icons/home.png" class="nav-icon" />
+          Dashboard
+        </a>
+        <a href="Inventory.html" class="nav-link">
+          <img src="icons/inventory.png" class="nav-icon" />
+          Inventory
+        </a>
+        <a href="#" class="nav-link active">
+          <img src="icons/orders.png" class="nav-icon" />
+          Orders
+        </a>
+        <a href="#" class="nav-link">
+          <img src="icons/customers.png" class="nav-icon" />
+          Customers
+        </a>
+        <a href="#" class="nav-link">
+          <img src="icons/salesreport.png" class="nav-icon" />
+          Sales Report
+        </a>
+        <a href="#" class="nav-link">
+          <img src="icons/accounts.png" class="nav-icon" />
+          Accounts
+        </a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <div class="top-bar">
+        <h1 class="orders-title">Orders Overview</h1>
+        <div class="profile-dropdown">
+          <div class="profile" onclick="toggleDropdown()">
+            <img src="AdminPhoto.jpg" alt="Profile Picture" />
+            <div class="profile-info">
+              <span>Santos, Nathaniel S.</span>
+              <small>ADMIN</small>
+            </div>
+            <span class="dropdown-icon">▼</span>
+          </div>
+          <div class="dropdown-menu" id="dropdownMenu">
+            <a href="#">View Profile</a>
+            <a href="#">Settings</a>
+            <a href="#">Logout</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="overview-cards">
+        <div class="card">
+          <span>Products:</span>
+          <strong>33</strong>
+        </div>
+        <div class="card">
+          <span>Orders:</span>
+          <strong>20</strong>
+        </div>
+        <div class="card">
+          <span>Customers:</span>
+          <strong>23</strong>
+        </div>
+        <div class="card">
+          <span>Sales:</span>
+          <strong>₱232,323</strong>
+        </div>
+      </div>
+
+      <div class="orders-section">
+        <div class="section-header">
+          <h2 class="recent-title">Recent Orders</h2>
+          <div class="group-by">
+            <button>Group By ▼</button>
+          </div>
+        </div>
+
+        <table class="orders-table">
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Customer</th>
+              <th>Product</th>
+              <th>Status</th>
+              <th>Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td colspan="5" class="empty-state">
+                No recent orders to display
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    function toggleDropdown() {
+      const dropdown = document.getElementById("dropdownMenu");
+      dropdown.classList.toggle("show");
+      document.addEventListener("click", function handler(e) {
+        if (!e.target.closest(".profile-dropdown")) {
+          dropdown.classList.remove("show");
+          document.removeEventListener("click", handler);
+        }
+      });
+    }
+  </script>
+</body>
+</html>

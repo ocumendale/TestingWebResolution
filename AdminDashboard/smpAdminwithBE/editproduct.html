@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Edit Product</h1>
+
+<form action="update_product.php" method="POST" enctype="multipart/form-data">
+  
+  <!-- Hidden product ID -->
+  <input type="hidden" name="product_id" value="123">
+
+  <label>Product Name:</label>
+  <input type="text" name="name" value="Rose Gold Engagement Ring" required>
+
+  <label>Category:</label>
+  <select name="category" required>
+    <option value="ring" selected>Ring</option>
+    <option value="earrings">Earrings</option>
+    <option value="bracelet">Bracelet</option>
+    <option value="necklace">Necklace</option>
+  </select>
+
+  <label>Material:</label>
+  <input type="text" name="material" value="Rose Gold 18K">
+
+  <label>Price:</label>
+  <input type="number" name="price" step="0.01" value="350.00" required>
+
+  <label>Stock:</label>
+  <input type="number" name="stock" value="10" required>
+
+  <label>Description:</label>
+  <textarea name="description">Elegant rose gold engagement ring with diamond.</textarea>
+
+  <label>Image:</label>
+  <input type="file" name="image">
+
+  <button type="submit">Update Product</button>
+</form>
+
+</body>
+</html>

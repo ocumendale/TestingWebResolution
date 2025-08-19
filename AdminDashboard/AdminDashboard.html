@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Qwigley&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="AdminDashboardCss.css" />
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <div class="logo">
+        <div class="sweetheart">SweetHeart</div>
+        <div class="goldshop">Gold Shop</div>
+      </div>
+
+      <br><br><br>
+      <nav class="nav">
+        <a href="#" class="nav-link active">
+          <img src="icons/home.png" alt="Dashboard" class="nav-icon" />
+          Dashboard
+        </a>
+        <a href="Inventory.html" class="nav-link">
+          <img src="icons/inventory.png" alt="Inventory" class="nav-icon" />
+          Inventory
+        </a>
+        <a href="Orders.html" class="nav-link">
+          <img src="icons/orders.png" alt="Orders" class="nav-icon" />
+          Orders
+        </a>
+        <a href="#" class="nav-link">
+          <img src="icons/customers.png" alt="Customers" class="nav-icon" />
+          Customers
+        </a>
+        <a href="#" class="nav-link">
+          <img src="icons/salesreport.png" alt="Sales Report" class="nav-icon" />
+          Sales Report
+        </a>
+        <a href="#" class="nav-link">
+          <img src="icons/accounts.png" alt="Accounts" class="nav-icon" />
+          Accounts
+        </a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <div class="top-bar">
+        <div class="profile-dropdown">
+          <div class="profile" onclick="toggleDropdown()">
+            <img src="AdminPhoto.jpg" alt="Profile Picture" />
+            <div class="profile-info">
+              <span>Santos, Nathaniel S.</span>
+              <small>ADMIN</small>
+            </div>
+            <span class="dropdown-icon">▼</span>
+          </div>
+          <div class="dropdown-menu" id="dropdownMenu">
+            <a href="#">View Profile</a>
+            <a href="#">Settings</a>
+            <a href="#">Logout</a>
+          </div>
+        </div>
+      </div>
+
+  <!-- JS -->
+  <script>
+    function toggleDropdown() {
+      const dropdown = document.getElementById("dropdownMenu");
+      dropdown.classList.toggle("show");
+  
+      document.addEventListener("click", function handler(e) {
+        if (!e.target.closest(".profile-dropdown")) {
+          dropdown.classList.remove("show");
+          document.removeEventListener("click", handler);
+        }
+      });
+    }
+  </script>  
+</body>
+</html>
